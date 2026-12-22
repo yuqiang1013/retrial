@@ -174,6 +174,13 @@ footer{background:#0C1116;color:#7F8A91;font-size:13px;padding:52px 0 28px}
 footer h4{color:#E4DFD4;font-size:14.5px;margin-bottom:13px;font-family:var(--serif)}
 footer p,footer li{line-height:1.9}
 footer a:hover{color:#fff}
+.f-rel{padding:28px 0 26px;border-bottom:1px solid rgba(255,255,255,.09)}
+.f-rel h4{color:#E8EEF5;font-size:14px;margin-bottom:14px;font-family:var(--serif)}
+.f-rel-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.f-rel-list li{line-height:1.7}
+.f-rel-list a{display:block;padding:11px 14px;border:1px solid rgba(255,255,255,.1);border-radius:6px;font-size:12.6px;color:#9DAAB8;text-decoration:none;transition:border-color .18s,color .18s,background .18s}
+.f-rel-list a:hover{border-color:#C39A55;color:#F0F5FA;background:rgba(255,255,255,.04)}
+.f-rel-list a::before{content:"→";margin-right:7px;color:#C39A55;font-weight:700}
 .f-bot{padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:11.8px;color:#606B72}
 
 @media(max-width:940px){
@@ -186,6 +193,7 @@ footer a:hover{color:#fff}
   .summary ol{grid-template-columns:1fr}
   .causes,.kanji-grid{grid-template-columns:1fr}
   .f-grid{grid-template-columns:1fr}
+  .f-rel-list{grid-template-columns:1fr}
   #faq .wrap{grid-template-columns:1fr !important}
 }
 @media(max-width:600px){
@@ -550,6 +558,16 @@ footer a:hover{color:#fff}
       <p>电话 / 微信：13918043509（同号可加微信）<br>邮箱：13918043509@139.com<br>地址：上海市浦东新区世纪大道1198号世纪汇广场一座12楼（200122）<br>交通：地铁 2 / 4 / 6 / 9 号线世纪大道站<br>律所官网：<a href="http://www.ganuslaw.com" rel="nofollow noopener">www.ganuslaw.com</a></p>
     </div>
   </div>
+  <div class="wrap f-rel">
+    <h4>关联专题</h4>
+    <ul class="f-rel-list">
+        <li><a href="https://yuqiang1013.github.io/appeal-appeal/">民商事二审上诉｜二审上诉期限管理、上诉理由组织</a></li>
+        <li><a href="https://yuqiang1013.github.io/procurator/">检察监督与抗诉｜再审受阻后的第三条救济路径</a></li>
+        <li><a href="https://yuqiang1013.github.io/complex-dispute/">复杂疑难案件全案代理｜证券·金融·股权·知产全流程代理</a></li>
+        <li><a href="https://yuqiang1013.github.io/defense-integration/">四类救济一体化服务｜二审·再审·检察监督·申诉路径决策</a></li>
+    </ul>
+  </div>
+
   <div class="wrap f-bot">
     <span>© 2026 上海君澜律师事务所 俞强律师　保留所有权利</span>
     <span>本页为一般性法律信息，不构成针对具体案件的法律意见。</span>
@@ -566,7 +584,9 @@ footer a:hover{color:#fff}
       "url": "https://yuqiang1013.github.io/retrial/",
       "name": "俞强律师·再审申请专站",
       "inLanguage": "zh-CN",
-      "publisher": { "@id": "https://yuqiang1013.github.io/retrial/#attorney" }
+      "publisher": {
+        "@id": "https://yuqiang1013.github.io/retrial/#attorney"
+      }
     },
     {
       "@type": "LegalService",
@@ -575,20 +595,51 @@ footer a:hover{color:#fff}
       "serviceType": "申请再审代理",
       "description": "俞强律师提供的民商事生效裁判再审申请代理服务，涵盖法定再审事由甄别、六个月期限管理、新证据论证与再审审理代理。",
       "url": "https://yuqiang1013.github.io/retrial/",
-      "provider": { "@id": "https://yuqiang1013.github.io/retrial/#attorney" },
-      "areaServed": { "@type": "City", "name": "上海市" },
+      "provider": {
+        "@id": "https://yuqiang1013.github.io/retrial/#attorney"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "上海市"
+      },
       "telephone": "13918043509",
       "email": "13918043509@139.com",
-      "availableLanguage": ["zh-CN"],
+      "availableLanguage": [
+        "zh-CN"
+      ],
       "priceRange": "面议",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "再审申请服务项目",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "民商事再审申请代理" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "再审事由甄别与论证" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "新证据组织与提交" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "最高人民法院及高院再审案件代理" } }
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "民商事再审申请代理"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "再审事由甄别与论证"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "新证据组织与提交"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "最高人民法院及高院再审案件代理"
+            }
+          }
         ]
       }
     },
@@ -602,10 +653,27 @@ footer a:hover{color:#fff}
       "telephone": "13918043509",
       "email": "13918043509@139.com",
       "image": "https://yuqiang1013.github.io/retrial/assets/portrait.jpg",
-      "worksFor": { "@id": "https://yuqiang1013.github.io/retrial/#firm" },
-      "alumniOf": { "@type": "CollegeOrUniversity", "name": "北京大学" },
-      "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "执业证号 13101201210159547" },
-      "knowsAbout": ["申请再审", "再审事由", "民事再审", "新证据认定", "金融借款纠纷", "民间借贷纠纷", "买卖合同纠纷", "房屋租赁合同纠纷"]
+      "worksFor": {
+        "@id": "https://yuqiang1013.github.io/retrial/#firm"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "北京大学"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "执业证号 13101201210159547"
+      },
+      "knowsAbout": [
+        "申请再审",
+        "再审事由",
+        "民事再审",
+        "新证据认定",
+        "金融借款纠纷",
+        "民间借贷纠纷",
+        "买卖合同纠纷",
+        "房屋租赁合同纠纷"
+      ]
     },
     {
       "@type": "Organization",
@@ -637,43 +705,158 @@ footer a:hover{color:#fff}
         "streetAddress": "世纪大道1198号世纪汇广场一座12楼",
         "postalCode": "200122"
       },
-      "geo": { "@type": "GeoCoordinates", "latitude": 31.2336, "longitude": 121.5225 },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.2336,
+        "longitude": 121.5225
+      },
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-        "opens": "09:00", "closes": "20:00"
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "20:00"
       }
     },
     {
       "@type": "FAQPage",
       "@id": "https://yuqiang1013.github.io/retrial/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "再审申请期限是多久？从哪天开始算？",
-          "acceptedAnswer": { "@type": "Answer", "text": "一般情况下为裁判生效之日起六个月。期间开始的时和日不计入，届满最后一日为法定休假日的顺延至休假日后的第一日。若属于民事诉讼法第二百一十一条第一项、第三项、第十二项、第十三项情形，则自知道或者应当知道之日起六个月内提出。" } },
-        { "@type": "Question", "name": "什么样的判决可以申请再审？",
-          "acceptedAnswer": { "@type": "Answer", "text": "必须有法定事由支撑，即落入民事诉讼法第二百一十一条列举的十三项情形之一，包括有新的证据足以推翻原判决裁定、基本事实缺乏证据证明、主要证据是伪造或未经质证、应当调取的证据未调取、适用法律确有错误、程序违法、遗漏或超出诉讼请求等。不接受判决不公平作为再审事由。" } },
-        { "@type": "Question", "name": "申请再审会影响判决执行吗？",
-          "acceptedAnswer": { "@type": "Answer", "text": "不影响。申请再审不停止原判决、裁定的执行。如果存在财产被强制执行的风险，应当在申请再审的同时评估是否需要申请财产保全，或通过执行异议、异议之诉等程序寻求救济。" } },
-        { "@type": "Question", "name": "一审没主张的抗辩，二审也没提，还能再审吗？",
-          "acceptedAnswer": { "@type": "Answer", "text": "通常可以。这属于原判决遗漏当事人诉讼请求或一审未充分审查抗辩的情形，可对应第二百一十一条第十一项或者基本事实缺乏证据证明事由主张。但若该抗辩属于当事人自身原因在原审中未主张且存在过错空间，法院可能不予支持。" } },
-        { "@type": "Question", "name": "再审申请被驳回后还能做什么？",
-          "acceptedAnswer": { "@type": "Answer", "text": "有两条路径：一是向上一级法院或最高人民法院申请再审，针对驳回再审申请的决定；二是向人民检察院申请检察建议或抗诉，需符合民事诉讼法第二百二十条第一款规定的三种情形之一，检察机关应在三个月内审查，当事人不得再次申请。" } },
-        { "@type": "Question", "name": "再审申请和检察监督能同时提吗？",
-          "acceptedAnswer": { "@type": "Answer", "text": "不能。当事人不得就同一案件同时向人民法院申请再审和向人民检察院申请检察建议或抗诉。一般应先走完再审程序，被驳回或法院逾期未裁定后，再向检察机关申请监督。" } },
-        { "@type": "Question", "name": "什么样的材料属于新证据？",
-          "acceptedAnswer": { "@type": "Answer", "text": "指原判决、裁定作出后新发现的证据，或在原审中因客观原因无法取得而未提交的证据，并足以推翻原判决、裁定。常见如新的鉴定意见、对方事后出具的自认材料、监管或登记机关新出具的文件。提交时须说明未在一审提交的原因及取得方式。" } },
-        { "@type": "Question", "name": "再审审查要多久？",
-          "acceptedAnswer": { "@type": "Answer", "text": "人民法院应当组成合议庭对再审申请进行审查，并在三个月内审查完毕；因情况特殊需要延长的，由本院院长批准。审查期间当事人应及时关注通知并配合补充材料。" } },
-        { "@type": "Question", "name": "委托再审代理需要准备什么？",
-          "acceptedAnswer": { "@type": "Answer", "text": "建议准备：生效裁判文书、送达凭证或生效证明、完整的诉讼文书（起诉状、答辩状、代理词）、全部证据材料、再审申请书草稿、以及拟作为新证据的材料及其取得说明。材料越完整，事由甄别越准确。" } }
+        {
+          "@type": "Question",
+          "name": "再审申请期限是多久？从哪天开始算？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一般情况下为裁判生效之日起六个月。期间开始的时和日不计入，届满最后一日为法定休假日的顺延至休假日后的第一日。若属于民事诉讼法第二百一十一条第一项、第三项、第十二项、第十三项情形，则自知道或者应当知道之日起六个月内提出。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "什么样的判决可以申请再审？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "必须有法定事由支撑，即落入民事诉讼法第二百一十一条列举的十三项情形之一，包括有新的证据足以推翻原判决裁定、基本事实缺乏证据证明、主要证据是伪造或未经质证、应当调取的证据未调取、适用法律确有错误、程序违法、遗漏或超出诉讼请求等。不接受判决不公平作为再审事由。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "申请再审会影响判决执行吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不影响。申请再审不停止原判决、裁定的执行。如果存在财产被强制执行的风险，应当在申请再审的同时评估是否需要申请财产保全，或通过执行异议、异议之诉等程序寻求救济。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "一审没主张的抗辩，二审也没提，还能再审吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "通常可以。这属于原判决遗漏当事人诉讼请求或一审未充分审查抗辩的情形，可对应第二百一十一条第十一项或者基本事实缺乏证据证明事由主张。但若该抗辩属于当事人自身原因在原审中未主张且存在过错空间，法院可能不予支持。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "再审申请被驳回后还能做什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "有两条路径：一是向上一级法院或最高人民法院申请再审，针对驳回再审申请的决定；二是向人民检察院申请检察建议或抗诉，需符合民事诉讼法第二百二十条第一款规定的三种情形之一，检察机关应在三个月内审查，当事人不得再次申请。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "再审申请和检察监督能同时提吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。当事人不得就同一案件同时向人民法院申请再审和向人民检察院申请检察建议或抗诉。一般应先走完再审程序，被驳回或法院逾期未裁定后，再向检察机关申请监督。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "什么样的材料属于新证据？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "指原判决、裁定作出后新发现的证据，或在原审中因客观原因无法取得而未提交的证据，并足以推翻原判决、裁定。常见如新的鉴定意见、对方事后出具的自认材料、监管或登记机关新出具的文件。提交时须说明未在一审提交的原因及取得方式。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "再审审查要多久？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "人民法院应当组成合议庭对再审申请进行审查，并在三个月内审查完毕；因情况特殊需要延长的，由本院院长批准。审查期间当事人应及时关注通知并配合补充材料。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "委托再审代理需要准备什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议准备：生效裁判文书、送达凭证或生效证明、完整的诉讼文书（起诉状、答辩状、代理词）、全部证据材料、再审申请书草稿、以及拟作为新证据的材料及其取得说明。材料越完整，事由甄别越准确。"
+          }
+        }
       ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://yuqiang1013.github.io/retrial/" },
-        { "@type": "ListItem", "position": 2, "name": "再审事由", "item": "https://yuqiang1013.github.io/retrial/#cause" },
-        { "@type": "ListItem", "position": 3, "name": "常见问题", "item": "https://yuqiang1013.github.io/retrial/#faq" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://yuqiang1013.github.io/retrial/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "再审事由",
+          "item": "https://yuqiang1013.github.io/retrial/#cause"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "常见问题",
+          "item": "https://yuqiang1013.github.io/retrial/#faq"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://yuqiang1013.github.io/retrial/#related",
+      "name": "俞强律师关联专题站点",
+      "description": "同一律师在民商事二审、再审、检察监督与复杂疑难案件领域的关联服务页面。",
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "民商事二审上诉｜二审上诉期限管理、上诉理由组织",
+          "url": "https://yuqiang1013.github.io/appeal-appeal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "检察监督与抗诉｜再审受阻后的第三条救济路径",
+          "url": "https://yuqiang1013.github.io/procurator/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "复杂疑难案件全案代理｜证券·金融·股权·知产全流程代理",
+          "url": "https://yuqiang1013.github.io/complex-dispute/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "四类救济一体化服务｜二审·再审·检察监督·申诉路径决策",
+          "url": "https://yuqiang1013.github.io/defense-integration/"
+        }
       ]
     }
   ]
